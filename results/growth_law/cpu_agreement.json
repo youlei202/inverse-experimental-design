@@ -1,0 +1,78 @@
+{
+  "cpu_run": {
+    "cpu": true,
+    "devices": [
+      0
+    ],
+    "source": {
+      "model.py": "8c5981323e9cde1f252934cb5877aebdb73e0ec232d211f3bd8da1b21bfaa146",
+      "search.py": "efa71878c3c828e807fd5f9a49154766f50ce63366783c778edeb009ebebe3f1"
+    },
+    "start": "2026-12-22T18:58:11.580548+00:00"
+  },
+  "gpu_run": {
+    "cpu": false,
+    "devices": [
+      0,
+      1,
+      2
+    ],
+    "source": {
+      "model.py": "8c5981323e9cde1f252934cb5877aebdb73e0ec232d211f3bd8da1b21bfaa146",
+      "search.py": "efa71878c3c828e807fd5f9a49154766f50ce63366783c778edeb009ebebe3f1"
+    },
+    "start": "2026-12-22T18:55:34.234221+00:00"
+  },
+  "matching": {
+    "additional_witnesses.csv": {
+      "cpu": "430b6ce2b9886c725adc300009ef83068e7dbde4bf032face3ac9d3699c58180",
+      "equal": true,
+      "gpu": "430b6ce2b9886c725adc300009ef83068e7dbde4bf032face3ac9d3699c58180"
+    },
+    "brackets.csv": {
+      "cpu": "def5679cf0d2e1763624928bf1b0a2eb3edddcf6f788acaa29d35f73a2f5131c",
+      "equal": true,
+      "gpu": "def5679cf0d2e1763624928bf1b0a2eb3edddcf6f788acaa29d35f73a2f5131c"
+    },
+    "controls.csv": {
+      "cpu": "62f9419bcc1f0604bddd820073ff8ad2125e8610c0d6c2b62f8d2526fe092cfc",
+      "equal": true,
+      "gpu": "62f9419bcc1f0604bddd820073ff8ad2125e8610c0d6c2b62f8d2526fe092cfc"
+    },
+    "fine_gaps.csv": {
+      "cpu": "4db966883d735d78f9dd90da346ae558a5cd1655b22b0d9a26c5e2598d2bff07",
+      "equal": true,
+      "gpu": "4db966883d735d78f9dd90da346ae558a5cd1655b22b0d9a26c5e2598d2bff07"
+    },
+    "fine_rules.csv": {
+      "cpu": "483948cdfeb3542f9809953f4a964c05cfcbde68845065e2f8a2b4ed8fc08dd2",
+      "equal": true,
+      "gpu": "483948cdfeb3542f9809953f4a964c05cfcbde68845065e2f8a2b4ed8fc08dd2"
+    },
+    "gaps.csv": {
+      "cpu": "d54c3782896bdc5638737e3ba8417a081ee5b19d27e17dfac6285fccd20cb99f",
+      "equal": true,
+      "gpu": "d54c3782896bdc5638737e3ba8417a081ee5b19d27e17dfac6285fccd20cb99f"
+    },
+    "grid.csv": {
+      "cpu": "d175215a0cfc09db89ca5c15e37a9d0ad54c7a3a26c653b0998d1d00c656654b",
+      "equal": true,
+      "gpu": "d175215a0cfc09db89ca5c15e37a9d0ad54c7a3a26c653b0998d1d00c656654b"
+    },
+    "prefix.csv": {
+      "cpu": "8c56ef637fd0993865d37b2ddb32c0333b3dc92660eeb45b29defebf02c04fb5",
+      "equal": true,
+      "gpu": "8c56ef637fd0993865d37b2ddb32c0333b3dc92660eeb45b29defebf02c04fb5"
+    },
+    "refined.csv": {
+      "cpu": "7827af274a95ae87e06a552638c59e82f8ef8fcbc9c01f3123a34f4b329138cc",
+      "equal": true,
+      "gpu": "7827af274a95ae87e06a552638c59e82f8ef8fcbc9c01f3123a34f4b329138cc"
+    },
+    "tests.csv": {
+      "cpu": "269c3cff6074542a65d14fd290aebe563a7a9707b2e3b7a74f87df4042815cc8",
+      "equal": false,
+      "gpu": "0041c1154ff45d379dbdc540e2a82811609b25d03e9f548a0de6553e5d3fd9d1"
+    }
+  }
+}

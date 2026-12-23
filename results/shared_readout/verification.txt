@@ -1,0 +1,21 @@
+Detector, 4%: [26.742584, 26.742585] pp, x=0.1206871766
+Detector, 5%: [24.467315, 24.467316] pp, x=0.1287607451
+Lund, 5%: all losses in percentage points, n=2 then n=3.
+pooled  optimal separate losses [0.977233, 0.977234] [1.203396, 1.203397]  fixed [2.199101, 2.199102]
+        explicit switches 1.929561 1.536698    fixed 3 labels 0.354551 0.851834
+        full power (%) 14.8824183 19.1696987
+        separate optimal cuts 0.2236068 0.13535036
+        common cut 0.12583406757042234
+        n=2, {'xmax': Fraction(17, 100)}, minimum loss [2.035414, 2.035415]
+        n=3, {'xmin': Fraction(29, 200)}, minimum loss [2.068596, 2.068597]
+        n=4 only [4.268885, 4.268886] n=2,3,4 together [4.268885, 4.268886]
+ train  optimal separate losses [1.000722, 1.000723] [1.278940, 1.278941]  fixed [2.275655, 2.275656]
+        explicit switches 1.880465 1.649835    fixed 3 labels 0.366313 0.883511
+     1  optimal separate losses [0.995618, 0.995619] [1.222806, 1.222807]  fixed [2.188600, 2.188601]
+        explicit switches 1.962629 1.570449    fixed 3 labels 0.329007 0.843251
+     2  optimal separate losses [0.968198, 0.968199] [1.203113, 1.203114]  fixed [2.192025, 2.192026]
+        explicit switches 1.952127 1.515998    fixed 3 labels 0.347567 0.871989
+     3  optimal separate losses [0.963279, 0.963280] [1.207121, 1.207122]  fixed [2.226922, 2.226923]
+        explicit switches 1.895731 1.533321    fixed 3 labels 0.372141 0.870188
+     4  optimal separate losses [0.981421, 0.981423] [1.175307, 1.175308]  fixed [2.188326, 2.188327]
+        explicit switches 1.906562 1.521138    fixed 3 labels 0.369566 0.816917

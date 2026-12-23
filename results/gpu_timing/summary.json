@@ -1,0 +1,11 @@
+{
+  "observations": 403568590848,
+  "matched_control": 905969664,
+  "mismatches": 0,
+  "predictions": 20,
+  "min_p_value": 0.05294294878317287,
+  "empirical_min_power": 0.96624755859375,
+  "empirical_max_size": 0.04601287841796875,
+  "reject_predictions": 0,
+  "failure_probability_bound": 0.00300942426641731
+}

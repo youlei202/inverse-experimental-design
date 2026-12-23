@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-22T22:49:20.098852+00:00",
+  "sha256": {
+    "fixed.py": "34294b9c69c46562234f46859487709dd317fa429298d05e317352ee7d3019dd",
+    "control.md": "abb9c38fc583fd8e12c53a83ca06e6de336904522f3fc6c75835521942cc89fc",
+    "acquisition.json": "62baad2ab7bd3540492a61899fa16ff1fd0b56594cfd784d1e26abce5280d3f7"
+  }
+}

@@ -1,0 +1,9 @@
+# Preserve exact byte streams in archived inputs, tables and acquisition scripts.
+* -text
+*.npz binary
+*.bin binary
+*.png binary
+*.svg text eol=lf
+# CSV writers use CRLF. Preserve the final newlines in the original growth code.
+*.csv whitespace=cr-at-eol
+experiments/02_growth_law/*.py whitespace=-blank-at-eof

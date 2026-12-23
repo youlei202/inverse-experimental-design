@@ -1,0 +1,141 @@
+{
+  "distributions": 8349,
+  "plans": [
+    {
+      "n": 2,
+      "signal_fraction": 0.8999999999068677,
+      "cycles": 162,
+      "p": 0.013373239810958483,
+      "q": 0.9064488604286418,
+      "size": 0.02656763607887556,
+      "power": 0.966562695206629,
+      "physical_size_ceiling": 0.028567636078875563,
+      "physical_power_floor": 0.964562695206629
+    },
+    {
+      "n": 3,
+      "signal_fraction": 0.8000000000465661,
+      "cycles": 162,
+      "p": 0.013373239810958483,
+      "q": 0.9064488604286418,
+      "size": 0.03958558052134097,
+      "power": 0.9798394268878453,
+      "physical_size_ceiling": 0.04158558052134097,
+      "physical_power_floor": 0.9778394268878453
+    },
+    {
+      "n": 4,
+      "signal_fraction": 0.7199999999720603,
+      "cycles": 162,
+      "p": 0.013373239810958483,
+      "q": 0.9064488604286418,
+      "size": 0.04600750669613626,
+      "power": 0.9727447522077817,
+      "physical_size_ceiling": 0.048007506696136265,
+      "physical_power_floor": 0.9707447522077817
+    },
+    {
+      "n": 3456,
+      "signal_fraction": 0.0018499998841434717,
+      "cycles": 186,
+      "p": 1.3265134579566759e-05,
+      "q": 0.5273467735011943,
+      "size": 0.04480962152001001,
+      "power": 0.9672579255216602,
+      "physical_size_ceiling": 0.04680962152001001,
+      "physical_power_floor": 0.9652579255216602
+    },
+    {
+      "n": 12288000,
+      "signal_fraction": 2.00001522898674e-06,
+      "cycles": 210,
+      "p": 3.4935262750009786e-09,
+      "q": 0.1384637018662068,
+      "size": 0.042020069823591216,
+      "power": 0.9681219851503234,
+      "physical_size_ceiling": 0.04402006982359122,
+      "physical_power_floor": 0.9661219851503234
+    }
+  ],
+  "primary": {
+    "lower_loss": 0.05446898306792333,
+    "rows": [
+      {
+        "n": 2,
+        "left": "1/1000",
+        "right": "1",
+        "lam": "None",
+        "no_cut_ceiling": 0.9050522580759008,
+        "physical_ceiling": 0.9070522580759008,
+        "loss_floor": 0.05751043713072811
+      },
+      {
+        "n": 3456,
+        "left": "3/10000000",
+        "right": "1/1000",
+        "lam": "61/100",
+        "no_cut_ceiling": 0.908788942453737,
+        "physical_ceiling": 0.910788942453737,
+        "loss_floor": 0.05446898306792333
+      },
+      {
+        "n": 12288000,
+        "left": "0",
+        "right": "3/10000000",
+        "lam": "13/10",
+        "no_cut_ceiling": 0.9091185043123536,
+        "physical_ceiling": 0.9111185043123536,
+        "loss_floor": 0.05500348083796979
+      }
+    ]
+  },
+  "additional_binary_bounds": [
+    {
+      "lower_loss": 0.09451789442623688,
+      "rows": [
+        {
+          "n": 2,
+          "left": "1/3125",
+          "right": "1",
+          "lam": "None",
+          "no_cut_ceiling": 0.8680448007803921,
+          "physical_ceiling": 0.8700448007803921,
+          "loss_floor": 0.09451789442623688
+        },
+        {
+          "n": 3456,
+          "left": "0",
+          "right": "1/3125",
+          "lam": "39/25",
+          "no_cut_ceiling": 0.8669304754856236,
+          "physical_ceiling": 0.8689304754856236,
+          "loss_floor": 0.0963274500360366
+        }
+      ]
+    },
+    {
+      "lower_loss": 0.36525006644601005,
+      "rows": [
+        {
+          "n": 2,
+          "left": "1/500000",
+          "right": "1",
+          "lam": "None",
+          "no_cut_ceiling": 0.5959757843083673,
+          "physical_ceiling": 0.5979757843083673,
+          "loss_floor": 0.3665869108982617
+        },
+        {
+          "n": 12288000,
+          "left": "0",
+          "right": "1/500000",
+          "lam": "33/10",
+          "no_cut_ceiling": 0.5988719187043134,
+          "physical_ceiling": 0.6008719187043134,
+          "loss_floor": 0.36525006644601005
+        }
+      ]
+    }
+  ],
+  "arithmetic": "Exact rational masses, 400-bit outward rounding for roots and powers"
+}

@@ -1,0 +1,13 @@
+{
+  "cpu": false,
+  "devices": [
+    0,
+    1,
+    2
+  ],
+  "source": {
+    "model.py": "8c5981323e9cde1f252934cb5877aebdb73e0ec232d211f3bd8da1b21bfaa146",
+    "search.py": "efa71878c3c828e807fd5f9a49154766f50ce63366783c778edeb009ebebe3f1"
+  },
+  "start": "2026-12-22T18:55:34.234221+00:00"
+}

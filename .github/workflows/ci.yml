@@ -1,0 +1,30 @@
+name: Reproduce
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install the package and paper dependencies
+        run: python -m pip install -e '.[paper]'
+      - name: Check the example and independent test cases
+        run: make demo test
+      - name: Recompute all seven studies
+        run: make verify
+      - name: Render paper figures and verify the README diagrams
+        run: |
+          make assets
+          git diff --exit-code -- docs/assets/*.svg

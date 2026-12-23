@@ -1,0 +1,14 @@
+{
+  "device": {
+    "driver_version": "620.70.10",
+    "memory.used": "0",
+    "name": "NVIDIA B200",
+    "pci.bus_id": "00000000:E4:00.0",
+    "temperature.gpu": "32.62",
+    "utilization.gpu": "0",
+    "uuid_hash": "4d3cea092eff93dd8b00f6e1c0b67dffd9f22ba5c795fbbb10306bf5654e3161"
+  },
+  "run": "same",
+  "seal": "56b553c2a1b034033eead03e4d995a0d2057e0242b7d134974a9bbc790ff1bf9",
+  "utc": "2026-12-21T23:44:05.028454+00:00"
+}

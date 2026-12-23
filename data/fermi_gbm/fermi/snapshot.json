@@ -1,0 +1,12 @@
+{
+  "witness_utc": "2026-12-21T23:17:59.313465+00:00",
+  "sha256": {
+    "fermi/calibration.json": "8d6dccddb73f6b052e6c289a9977859cd4215d3fcb5c8565ee111d988c8e8dd6",
+    "fermi/frozen.json": "1cf16296ea6e94d88c9ca7b063b74e1208aa869dcdadd18ad839b953760fa815",
+    "fermi/gbm.py": "048aa9886df83b726867ab07a7f9717af3577f07d4b3dfbc14538f96d14a6e6d",
+    "fermi/plan.md": "5d40bc200019a0715ba4a3f627804cf19468e8fd359fbf40719297bf8b50efa9",
+    "fermi/protocol.json": "a7b4343c19e0c5bfdafed9fc753a7d6da4ebf20ceb2dcde23e110a3e61f267f9",
+    "fermi/readout.csv": "19b8ec37c740d9691fff38eea5a4860021079f58b154303e6873d62cfc00c0d0",
+    "fermi/requirements.txt": "173ea63c87e893e59bc8a094e6f627d43c9596d5316ba9aa8a0fb431441f5d7f"
+  }
+}

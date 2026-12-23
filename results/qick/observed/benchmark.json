@@ -1,0 +1,121 @@
+{
+  "kernel": "single BLAS thread plus NumPy searchsorted and packbits",
+  "platform": "Linux-6.12.0-124.56.5.el10_1.x86_64-x86_64-with-glibc2.39",
+  "cpu": "",
+  "bench": {
+    "fixed_binary": {
+      "bits": 1,
+      "rows": 10000,
+      "packed_bytes": 1250,
+      "median_ns_per_row": 77.8344,
+      "batch_ns_after_warmup": [
+        1190121,
+        1003472,
+        843404,
+        824143,
+        793454,
+        767634,
+        758645,
+        739304,
+        778344,
+        756464,
+        750134
+      ]
+    },
+    "switch_g": {
+      "bits": 1,
+      "rows": 10000,
+      "packed_bytes": 1250,
+      "median_ns_per_row": 72.3864,
+      "batch_ns_after_warmup": [
+        746334,
+        767134,
+        754445,
+        695364,
+        700055,
+        712015,
+        739014,
+        712314,
+        732515,
+        723864,
+        704585
+      ]
+    },
+    "switch_e": {
+      "bits": 1,
+      "rows": 10000,
+      "packed_bytes": 1250,
+      "median_ns_per_row": 70.9825,
+      "batch_ns_after_warmup": [
+        733555,
+        718194,
+        709825,
+        741924,
+        728094,
+        718255,
+        698015,
+        705544,
+        708565,
+        690895,
+        703004
+      ]
+    },
+    "shared3": {
+      "bits": 2,
+      "rows": 10000,
+      "packed_bytes": 2500,
+      "median_ns_per_row": 80.4414,
+      "batch_ns_after_warmup": [
+        898374,
+        850313,
+        816414,
+        794224,
+        790164,
+        811774,
+        808923,
+        804414,
+        798084,
+        797764,
+        796004
+      ]
+    },
+    "shared4": {
+      "bits": 2,
+      "rows": 10000,
+      "packed_bytes": 2500,
+      "median_ns_per_row": 80.0514,
+      "batch_ns_after_warmup": [
+        822604,
+        807724,
+        790634,
+        801003,
+        800514,
+        803404,
+        798584,
+        786084,
+        809164,
+        794634,
+        784684
+      ]
+    },
+    "finite8": {
+      "bits": 3,
+      "rows": 10000,
+      "packed_bytes": 3750,
+      "median_ns_per_row": 80.2614,
+      "batch_ns_after_warmup": [
+        792224,
+        799994,
+        805054,
+        802414,
+        807294,
+        812064,
+        829193,
+        802614,
+        801564,
+        806044,
+        792364
+      ]
+    }
+  }
+}

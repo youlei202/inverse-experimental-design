@@ -1,0 +1,32 @@
+{
+  "finish": "2026-12-22T19:11:07.403668+00:00",
+  "gpus": {
+    "6": {
+      "cupy": "14.3.0",
+      "device": 0,
+      "driver": 13020,
+      "model": "NVIDIA GeForce RTX 5090",
+      "rng": "cuRAND Philox4x32-10",
+      "runtime": 12090
+    },
+    "14": {
+      "cupy": "14.3.0",
+      "device": 1,
+      "driver": 13020,
+      "model": "NVIDIA GeForce RTX 5090",
+      "rng": "cuRAND Philox4x32-10",
+      "runtime": 12090
+    },
+    "15": {
+      "cupy": "14.3.0",
+      "device": 2,
+      "driver": 13020,
+      "model": "NVIDIA GeForce RTX 5090",
+      "rng": "cuRAND Philox4x32-10",
+      "runtime": 12090
+    }
+  },
+  "seconds": 4.8591132164001465,
+  "sha": "651f588d2b3d8cf1faaf4dcdefc2888200f173728ca6b6dfef389f5752a03979",
+  "start": "2026-12-22T19:11:02.544566+00:00"
+}

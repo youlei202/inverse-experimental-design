@@ -1,0 +1,1588 @@
+{
+  "format": "ied/1",
+  "spec": {
+    "states": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "null": {
+      "g": "0.5",
+      "e": "0.5"
+    },
+    "plans": [
+      {
+        "name": "G",
+        "alt": "g",
+        "n": 1,
+        "alpha": "0.2",
+        "design_alpha": "0.192",
+        "epsilon": "0.03",
+        "lengths": []
+      },
+      {
+        "name": "E",
+        "alt": "e",
+        "n": 1,
+        "alpha": "0.2",
+        "design_alpha": "0.192",
+        "epsilon": "0.03",
+        "lengths": [
+          2
+        ]
+      }
+    ],
+    "device": {
+      "labels": 2,
+      "mode": "fixed",
+      "readout": "randomized",
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "sampling": "empirical",
+    "confidence": "0.975"
+  },
+  "calibration_sha256": "740c1d780ea99feba4766bf6c48581daf4bb2be269c3088be3c20edc75d072f9",
+  "spec_sha256": "fcad168c4fa0757f988b384d9328a404361f51cec011aa01a6dc39f2dacf2432",
+  "recipes": [
+    {
+      "id": "fixed_1",
+      "budget": 1,
+      "plan": "G",
+      "n": 1,
+      "source": "constant",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "test": {
+        "n": 1,
+        "labels": 1,
+        "threshold": "1",
+        "tie": "24/125",
+        "reject": [
+          {
+            "counts": [
+              1
+            ],
+            "prob": "24/125"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_1",
+      "budget": 1,
+      "plan": "E",
+      "n": 1,
+      "source": "constant",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "test": {
+        "n": 1,
+        "labels": 1,
+        "threshold": "1",
+        "tie": "24/125",
+        "reject": [
+          {
+            "counts": [
+              1
+            ],
+            "prob": "24/125"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_1",
+      "budget": 1,
+      "plan": "G",
+      "n": 1,
+      "source": "constant",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "test": {
+        "n": 1,
+        "labels": 1,
+        "threshold": "1",
+        "tie": "24/125",
+        "reject": [
+          {
+            "counts": [
+              1
+            ],
+            "prob": "24/125"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_1",
+      "budget": 1,
+      "plan": "E",
+      "n": 1,
+      "source": "constant",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "test": {
+        "n": 1,
+        "labels": 1,
+        "threshold": "1",
+        "tie": "24/125",
+        "reject": [
+          {
+            "counts": [
+              1
+            ],
+            "prob": "24/125"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_2",
+      "budget": 2,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "kernel": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "37581/1048576",
+          "1010995/1048576"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "40321233753/26533838500",
+        "tie": "100663296/265338385",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "100663296/265338385"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_2",
+      "budget": 2,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "kernel": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "37581/1048576",
+          "1010995/1048576"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "39682356753/25894961500",
+        "tie": "100663296/258949615",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "100663296/258949615"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_2",
+      "budget": 2,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_2",
+      "budget": 2,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_3",
+      "budget": 3,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_3",
+      "budget": 3,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_3",
+      "budget": 3,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_3",
+      "budget": 3,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_4",
+      "budget": 4,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_4",
+      "budget": 4,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_4",
+      "budget": 4,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_4",
+      "budget": 4,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_5",
+      "budget": 5,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_5",
+      "budget": 5,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_5",
+      "budget": 5,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_5",
+      "budget": 5,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_6",
+      "budget": 6,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_6",
+      "budget": 6,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_6",
+      "budget": 6,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_6",
+      "budget": 6,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_7",
+      "budget": 7,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_7",
+      "budget": 7,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_7",
+      "budget": 7,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_7",
+      "budget": 7,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_8",
+      "budget": 8,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_8",
+      "budget": 8,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_8",
+      "budget": 8,
+      "plan": "G",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_8",
+      "budget": 8,
+      "plan": "E",
+      "n": 1,
+      "source": "binary_ROC",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 1,
+        "labels": 2,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw",
+      "budget": 8,
+      "plan": "G",
+      "n": 1,
+      "source": "identity",
+      "sweep": false,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "test": {
+        "n": 1,
+        "labels": 8,
+        "threshold": "8019/4600",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "candidate_1",
+      "budget": 3,
+      "plan": "G",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4331/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              1,
+              0,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw",
+      "budget": 8,
+      "plan": "E",
+      "n": 1,
+      "source": "identity",
+      "sweep": false,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "test": {
+        "n": 1,
+        "labels": 8,
+        "threshold": "2011/1150",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "candidate_1",
+      "budget": 3,
+      "plan": "E",
+      "n": 1,
+      "source": "supplied",
+      "sweep": false,
+      "map": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "test": {
+        "n": 1,
+        "labels": 3,
+        "threshold": "4363/2400",
+        "tie": "1",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_2",
+      "budget": 2,
+      "plan": "E",
+      "n": 2,
+      "source": "binary_ROC",
+      "sweep": true,
+      "kernel": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "37581/1048576",
+          "1010995/1048576"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "test": {
+        "n": 2,
+        "labels": 2,
+        "threshold": "1574689437472364703009/670549031086482250000",
+        "tie": "2111062325329920/2682196124345929",
+        "reject": [
+          {
+            "counts": [
+              0,
+              2
+            ],
+            "prob": "2111062325329920/2682196124345929"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch_2",
+      "budget": 2,
+      "plan": "E",
+      "n": 2,
+      "source": "binary_ROC",
+      "sweep": true,
+      "map": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "test": {
+        "n": 2,
+        "labels": 2,
+        "threshold": "35501731/24240000",
+        "tie": "1/2",
+        "reject": [
+          {
+            "counts": [
+              0,
+              2
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              1,
+              1
+            ],
+            "prob": "1/2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw",
+      "budget": 8,
+      "plan": "E",
+      "n": 2,
+      "source": "identity",
+      "sweep": true,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "test": {
+        "n": 2,
+        "labels": 8,
+        "threshold": "7176877/3910000",
+        "tie": "297/782",
+        "reject": [
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "prob": "1"
+          },
+          {
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "prob": "297/782"
+          }
+        ]
+      }
+    }
+  ]
+}

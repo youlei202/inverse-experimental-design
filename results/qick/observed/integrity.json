@@ -1,0 +1,43 @@
+{
+  "start_utc": "2026-12-21T23:23:47.859733+00:00",
+  "end_utc": "2026-12-21T23:23:53.622586+00:00",
+  "lock": "fa095f3af0618a9728afb092bcf0e6f46642264b182e256ddf431a1b3f69714e",
+  "files": {
+    "test-00.bin": "672e576f559151f75648f8094adc7861adda42b8fdd95cb2c78afe2f71845c34",
+    "test-01.bin": "fc9a2f6e98bac5ba59a13a86ceb19cc3cff5599612e5f015cb71c332ab001b68",
+    "test-02.bin": "c788bc1c201323b5cca9d05857cfb94eeb9fa5c8abd9f3bcff03149af2c25d5f",
+    "test-03.bin": "4839e28d523d82ebe4a58017baf7b7cec931ff3ce3e2fce3f1d2a6093be6169c",
+    "test-04.bin": "d7ce321ae824a3035436d00091ef20c7c5aa32e6734ed7d9a12fa9442ba66ee8",
+    "test-05.bin": "2ede6b15bf8abff50358d9fa2771dc1fd20d4182c09ee0433976201455a0108f",
+    "test-06.bin": "7841905e52d636899a33997fd2727a29d5e1b3f7469b96cadbcfbd07392f440b",
+    "test-07.bin": "b48ed2b037b6480c0315fbc8eb809c76a63b2e7b69f5666ac3dd8580773e27ad",
+    "test-08.bin": "9ca4d53839f0e5274fa9eebc6fcfaafd8f8e0a47c378b6d38be95a730db15d77",
+    "test-09.bin": "7ac7d6eb7cf4e65eef3e6cd69c4db8702bc7fd1786e89474a8793c08505d8432",
+    "testY.npy": "cebbf84d731b4526b97ded31fa8190fce94c95d842cd0e22b732577503842ca1"
+  },
+  "duplicate_rows": 0,
+  "train_rows": 120000,
+  "test_rows": 100000,
+  "label_transitions": [
+    4999,
+    9999,
+    14999,
+    19999,
+    24999,
+    29999,
+    34999,
+    39999,
+    44999,
+    49999,
+    54999,
+    59999,
+    64999,
+    69999,
+    74999,
+    79999,
+    84999,
+    89999,
+    94999
+  ],
+  "n_transitions": 19
+}

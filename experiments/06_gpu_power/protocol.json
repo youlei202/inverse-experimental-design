@@ -1,0 +1,25 @@
+{
+  "version": "gpu-power-1",
+  "sensor": "median of NVML field 186, board power mW, target 200/280/360 ms",
+  "cuts_mw": [160000, 275000, 300000, 330000, 365000, 405000, 565000],
+  "loads": {"L":[1,2], "M":[16,17,18], "H":[33,34,35]},
+  "memory_mib_per_copy": 128,
+  "alpha": 0.05, "min_power": 0.90, "epsilon": 0.10,
+  "shared_decoder_probability": 0.55,
+  "primary_null": "25 randomized control trials per block (1 L, 23 M, 1 H)",
+  "secondary_null": "the 23 M controls of each block",
+  "alternative_trials_per_direction": 5,
+  "block_length": 35,
+  "warmup": [17,17,17,17,17],
+  "runs": {
+    "calibration": {"device":"A", "seed":621111, "blocks":6},
+    "same": {"device":"A", "seed":791524, "blocks":20},
+    "transfer": {"device":"B", "seed":409437, "blocks":20}
+  },
+  "required_blocks_per_validation": 16,
+  "minimum_validations": 2,
+  "design": "Among all contiguous 3-way cuts on the 8 states, minimize first the largest threshold violation, then summed violations, then worst power loss, then maximum false alarm, then distance to the two empty-gap centers on calibration, then ordered cut indices.",
+  "primary": "In each validation, pooled and in at least 16 of 20 blocks, switching and shared three must satisfy both tasks, universal binary loss lower bound > epsilon, the shared flag with 0.55 rejection must respect alpha and exceed epsilon loss. Raw failures and empty blocks count against the prediction.",
+  "secondary": "For steady M controls only, predict union flag with decoder 1 sufficient. Analyze energy counter delta / window duration through the same cuts descriptively. Preserve all trials including deadline overruns.",
+  "scope": "Finite empirical power codes. No independence, counter accuracy, future rate or other hardware guarantee."
+}

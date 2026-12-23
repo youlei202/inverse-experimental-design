@@ -1,0 +1,7 @@
+class,x,count
+background,low,80
+background,intermediate,16
+background,high,4
+signal,low,10
+signal,intermediate,40
+signal,high,50

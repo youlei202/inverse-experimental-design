@@ -1,0 +1,72 @@
+[
+  {
+    "card": "A",
+    "length": 2,
+    "runs": 524288,
+    "perturbed": 471678,
+    "readings": 1048576
+  },
+  {
+    "card": "A",
+    "length": 3,
+    "runs": 524288,
+    "perturbed": 707494,
+    "readings": 1572864
+  },
+  {
+    "card": "A",
+    "length": 4,
+    "runs": 524288,
+    "perturbed": 943869,
+    "readings": 2097152
+  },
+  {
+    "card": "A",
+    "length": 3456,
+    "runs": 131072,
+    "perturbed": 203845305,
+    "readings": 452984832
+  },
+  {
+    "card": "A",
+    "length": 12288000,
+    "runs": 16384,
+    "perturbed": 90596993714,
+    "readings": 201326592000
+  },
+  {
+    "card": "B",
+    "length": 2,
+    "runs": 524288,
+    "perturbed": 471708,
+    "readings": 1048576
+  },
+  {
+    "card": "B",
+    "length": 3,
+    "runs": 524288,
+    "perturbed": 707682,
+    "readings": 1572864
+  },
+  {
+    "card": "B",
+    "length": 4,
+    "runs": 524288,
+    "perturbed": 943707,
+    "readings": 2097152
+  },
+  {
+    "card": "B",
+    "length": 3456,
+    "runs": 131072,
+    "perturbed": 203837510,
+    "readings": 452984832
+  },
+  {
+    "card": "B",
+    "length": 12288000,
+    "runs": 16384,
+    "perturbed": 90597078997,
+    "readings": 201326592000
+  }
+]

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="314" viewBox="0 0 1120 314" role="img">
+<title>The clock intervals that the readout must distinguish</title><desc>The three lists require two, three and four labels for increasingly rare perturbations. At fixed strength two labels suffice over all five lengths.</desc>
+<style>text {font-family: "Helvetica Neue",Arial,"Liberation Sans",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="314" rx="12" fill="#f3f7f9"/>
+<text x="32" y="43" text-anchor="start" font-weight="700" font-size="21" fill="#102837">Run lengths</text>
+<text x="576" y="34" text-anchor="middle" font-weight="700" font-size="21" fill="#102837">Time per reading (cycles)</text>
+<text x="906" y="43" text-anchor="middle" font-weight="700" font-size="21" fill="#102837">Labels</text>
+<text x="1037" y="43" text-anchor="middle" font-weight="700" font-size="21" fill="#102837">Fixed bits</text>
+<text x="452" y="65" text-anchor="middle" font-weight="400" font-size="18" fill="#455e6c">162</text>
+<path d="M452,71 L452,294" stroke="#8da5b1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="576" y="65" text-anchor="middle" font-weight="400" font-size="18" fill="#455e6c">186</text>
+<path d="M576,71 L576,294" stroke="#8da5b1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="700" y="65" text-anchor="middle" font-weight="400" font-size="18" fill="#455e6c">210</text>
+<path d="M700,71 L700,294" stroke="#8da5b1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="32" y="105" text-anchor="start" font-weight="400" font-size="21" fill="#102837">2  /  3  /  4</text>
+<rect x="330" y="81" width="120" height="34" rx="3" fill="#b9dbe5"/>
+<rect x="454" y="81" width="368" height="34" rx="3" fill="#5eaab6"/>
+<text x="906" y="106" text-anchor="middle" font-weight="700" font-size="26" fill="#102837">2</text>
+<text x="1037" y="106" text-anchor="middle" font-weight="400" font-size="24" fill="#455e6c">1</text>
+<text x="32" y="156" text-anchor="start" font-weight="400" font-size="21" fill="#102837">2  /  3  /  3,456</text>
+<rect x="330" y="132" width="120" height="34" rx="3" fill="#b9dbe5"/>
+<rect x="454" y="132" width="120" height="34" rx="3" fill="#5eaab6"/>
+<rect x="578" y="132" width="244" height="34" rx="3" fill="#157984"/>
+<text x="906" y="157" text-anchor="middle" font-weight="700" font-size="26" fill="#102837">3</text>
+<text x="1037" y="157" text-anchor="middle" font-weight="400" font-size="24" fill="#455e6c">2</text>
+<text x="32" y="207" text-anchor="start" font-weight="400" font-size="21" fill="#102837">2  /  3,456  /  12,288,000</text>
+<rect x="330" y="183" width="120" height="34" rx="3" fill="#b9dbe5"/>
+<rect x="454" y="183" width="120" height="34" rx="3" fill="#5eaab6"/>
+<rect x="578" y="183" width="120" height="34" rx="3" fill="#157984"/>
+<rect x="702" y="183" width="120" height="34" rx="3" fill="#123d56"/>
+<text x="906" y="208" text-anchor="middle" font-weight="700" font-size="26" fill="#102837">4</text>
+<text x="1037" y="208" text-anchor="middle" font-weight="400" font-size="24" fill="#455e6c">2</text>
+<text x="32" y="268" text-anchor="start" font-weight="400" font-size="21" fill="#102837">Fixed rate, all lengths</text>
+<rect x="330" y="244" width="120" height="34" rx="3" fill="#b9dbe5"/>
+<rect x="454" y="244" width="368" height="34" rx="3" fill="#5eaab6"/>
+<text x="906" y="269" text-anchor="middle" font-weight="700" font-size="26" fill="#102837">2</text>
+<text x="1037" y="269" text-anchor="middle" font-weight="400" font-size="24" fill="#455e6c">1</text>
+<path d="M32,231 L1088,231" stroke="#b5cad3" stroke-width="1.2" stroke-dasharray="none"/>
+</svg>

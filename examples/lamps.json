@@ -1,0 +1,42 @@
+{
+  "states": [
+    "000",
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110",
+    "111"
+  ],
+  "null": "background",
+  "plans": [
+    {
+      "name": "light1",
+      "n": 1,
+      "alt": "signal1",
+      "alpha": 0.05,
+      "epsilon": 0.01
+    },
+    {
+      "name": "light2",
+      "n": 1,
+      "alt": "signal2",
+      "alpha": 0.05,
+      "epsilon": 0.01
+    },
+    {
+      "name": "light3",
+      "n": 1,
+      "alt": "signal3",
+      "alpha": 0.05,
+      "epsilon": 0.01
+    }
+  ],
+  "device": {
+    "labels": 6,
+    "mode": "fixed",
+    "readout": "randomized"
+  },
+  "sampling": "empirical"
+}

@@ -1,0 +1,772 @@
+{
+  "cuts": [
+    2,
+    6
+  ],
+  "cuts_mw": [
+    275000,
+    405000
+  ],
+  "forecast": {
+    "alternative_energy": {
+      "counts": [
+        [
+          0,
+          16,
+          34,
+          0,
+          37,
+          58,
+          5,
+          0
+        ],
+        [
+          0,
+          29,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          16,
+          0
+        ]
+      ],
+      "flag": [
+        {
+          "loss": -0.07854166666666666,
+          "passes": false,
+          "power": 0.5316666666666666,
+          "size": 0.077
+        },
+        {
+          "loss": 0.2601149425287356,
+          "passes": false,
+          "power": 0.29333333333333333,
+          "size": 0.077
+        }
+      ],
+      "joint": [
+        {
+          "loss": -0.5135416666666667,
+          "passes": false,
+          "power": 0.9666666666666667,
+          "size": 0.10666666666666667
+        },
+        {
+          "loss": 0.020114942528735632,
+          "passes": false,
+          "power": 0.5333333333333333,
+          "size": 0.03333333333333333
+        }
+      ],
+      "lower": 0.16109913793103448,
+      "oracle": [
+        0.453125,
+        0.553448275862069
+      ],
+      "success": false,
+      "switch": [
+        {
+          "loss": -0.5135416666666667,
+          "passes": false,
+          "power": 0.9666666666666667,
+          "size": 0.10666666666666667
+        },
+        {
+          "loss": 0.020114942528735632,
+          "passes": false,
+          "power": 0.5333333333333333,
+          "size": 0.03333333333333333
+        }
+      ]
+    },
+    "block_successes": 6,
+    "blocks": [
+      {
+        "counts": [
+          [
+            0,
+            1,
+            0,
+            3,
+            20,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      },
+      {
+        "counts": [
+          [
+            0,
+            1,
+            0,
+            2,
+            21,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      },
+      {
+        "counts": [
+          [
+            0,
+            1,
+            1,
+            3,
+            18,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      },
+      {
+        "counts": [
+          [
+            0,
+            1,
+            0,
+            3,
+            20,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      },
+      {
+        "counts": [
+          [
+            0,
+            1,
+            0,
+            6,
+            17,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      },
+      {
+        "counts": [
+          [
+            0,
+            1,
+            0,
+            0,
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "flag": [
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          },
+          {
+            "loss": 0.45,
+            "passes": false,
+            "power": 0.55,
+            "size": 0.044
+          }
+        ],
+        "joint": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ],
+        "lower": 0.375,
+        "oracle": [
+          1.0,
+          1.0
+        ],
+        "success": true,
+        "switch": [
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          },
+          {
+            "loss": 0.0,
+            "passes": true,
+            "power": 1.0,
+            "size": 0.04
+          }
+        ]
+      }
+    ],
+    "gate": true,
+    "late_slots": 839,
+    "max_temperature": 39,
+    "n": 210,
+    "pooled": {
+      "counts": [
+        [
+          0,
+          6,
+          1,
+          17,
+          119,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0
+        ]
+      ],
+      "flag": [
+        {
+          "loss": 0.45,
+          "passes": false,
+          "power": 0.55,
+          "size": 0.044
+        },
+        {
+          "loss": 0.45,
+          "passes": false,
+          "power": 0.55,
+          "size": 0.044
+        }
+      ],
+      "joint": [
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.04
+        },
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.04
+        }
+      ],
+      "lower": 0.375,
+      "oracle": [
+        1.0,
+        1.0
+      ],
+      "success": true,
+      "switch": [
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.04
+        },
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.04
+        }
+      ]
+    },
+    "seconds": 76.751819436,
+    "steady": {
+      "counts": [
+        [
+          0,
+          0,
+          1,
+          17,
+          119,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0
+        ]
+      ],
+      "flag": [
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        },
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        }
+      ],
+      "joint": [
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        },
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        }
+      ],
+      "lower": 0,
+      "oracle": [
+        1.0,
+        1.0
+      ],
+      "success": true,
+      "switch": [
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        },
+        {
+          "loss": 0.0,
+          "passes": true,
+          "power": 1.0,
+          "size": 0.0
+        }
+      ]
+    }
+  },
+  "ranges_mw": [
+    [
+      200303,
+      239581
+    ],
+    [
+      294912,
+      366228
+    ],
+    [
+      434003,
+      513108
+    ]
+  ]
+}

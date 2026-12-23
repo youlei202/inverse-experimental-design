@@ -1,0 +1,142 @@
+{
+  "cpu_difference": {
+    "coin": {
+      "different": 1163,
+      "largest": 1.7763568394002505e-14
+    },
+    "false_alarm": {
+      "different": 1162,
+      "largest": 4.440892098500626e-16
+    },
+    "power": {
+      "different": 160,
+      "largest": 4.440892098500626e-16
+    }
+  },
+  "grid": {
+    "fine": {
+      "max_loss_upper": 0.049987119580699436,
+      "menu": {
+        "at_24_198": [
+          10,
+          21
+        ],
+        "count": 384,
+        "resolved": 91,
+        "resolved_initially": 91,
+        "strictly_cheaper": 0
+      },
+      "min_bit_power": 0.9631168324846208,
+      "prefix": {
+        "at_24_198": [
+          16,
+          21
+        ],
+        "count": 4632,
+        "resolved": 1616,
+        "resolved_initially": 1112
+      },
+      "raw_symbols": 218
+    },
+    "irregular": {
+      "menu": {
+        "at_24_198": [
+          10,
+          16
+        ],
+        "count": 384,
+        "resolved": 139,
+        "resolved_initially": 139,
+        "strictly_cheaper": 33
+      },
+      "min_bit_power": 0.9631168315678431,
+      "prefix": {
+        "at_24_198": [
+          16,
+          16
+        ],
+        "count": 4632,
+        "resolved": 4632,
+        "resolved_initially": 4374
+      },
+      "raw_symbols": 18
+    },
+    "regular": {
+      "menu": {
+        "at_24_198": [
+          11,
+          18
+        ],
+        "count": 384,
+        "resolved": 176,
+        "resolved_initially": 176,
+        "strictly_cheaper": 44
+      },
+      "min_bit_power": 0.9631168231582989,
+      "prefix": {
+        "at_24_198": [
+          18,
+          18
+        ],
+        "count": 4632,
+        "resolved": 4632,
+        "resolved_initially": 4384
+      },
+      "raw_symbols": 20
+    }
+  },
+  "replay": {
+    "followup": {
+      "raw": {
+        "bound": 0.009278790747283624,
+        "checks": 12,
+        "max_error": 0.0015594483421874153,
+        "misses": 0,
+        "raw_observations": 528482304,
+        "unique_trials": 786432
+      },
+      "wait": {
+        "bound": 0.004639395373641812,
+        "checks": 386,
+        "max_error": 0.0013435362769531958,
+        "misses": 0,
+        "raw_observations": 0,
+        "unique_trials": 101187584
+      }
+    },
+    "mc": {
+      "raw": {
+        "bound": 0.009719964213874693,
+        "checks": 36,
+        "max_error": 0.0022175050007137154,
+        "misses": 0,
+        "raw_observations": 1585446912,
+        "unique_trials": 2359296
+      },
+      "wait": {
+        "bound": 0.004859982106937347,
+        "checks": 1158,
+        "max_error": 0.0015060425899810007,
+        "misses": 0,
+        "raw_observations": 0,
+        "unique_trials": 303562752
+      }
+    },
+    "total": {
+      "checks": 1602,
+      "misses": 0,
+      "raw_observations": 8564768768,
+      "unique_trials": 408289280
+    },
+    "transition": {
+      "raw": {
+        "bound": 0.0076151351700015826,
+        "checks": 10,
+        "max_error": 0.001239013771874957,
+        "misses": 0,
+        "raw_observations": 6450839552,
+        "unique_trials": 393216
+      }
+    }
+  }
+}

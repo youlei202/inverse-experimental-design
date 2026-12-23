@@ -1,0 +1,11 @@
+All 21 full-support models attain the formula at alpha=0.05.
+Lights, independent=False: M*=4, D_3 >= 6/29, attained powers [0.95, 0.95, 0.95]
+Lights, independent=True: M*=7, D_6 >= 3/290, attained powers [0.95, 0.95, 0.94775]
+Equal individual ROC, rank 6, common=True: M*=2 (lossless)
+Equal individual ROC, rank 6, common=False: M*=64 (lossless)
+Rank one, missing a scale: power <= 0.2246455; required >= 0.9832621
+Grid t=-1, alpha_3=5/8, M*=5
+Grid t=1, alpha_3=3/8, M*=7
+Grid t=5/2, alpha_3=5/16, M*=6
+Grid t=4, alpha_3=3/16, M*=6
+Grid t=13/2, alpha_3=1/16, M*=4

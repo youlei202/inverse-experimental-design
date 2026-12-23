@@ -1,0 +1,18 @@
+{"n": 3456, "elapsed": 0.0, "utc": "20261222T223907Z", "started": true}
+{"n": 3456, "elapsed": 0.153, "utc": "20261222T223907Z", "done": 512, "temperature": 37, "errors": 0}
+{"n": 3456, "elapsed": 0.297, "utc": "20261222T223907Z", "done": 1024, "temperature": 37, "errors": 0}
+{"n": 3456, "elapsed": 0.441, "utc": "20261222T223907Z", "done": 1536, "temperature": 38, "errors": 0}
+{"n": 3456, "elapsed": 0.586, "utc": "20261222T223907Z", "done": 2048, "temperature": 38, "errors": 0}
+{"n": 3456, "elapsed": 0.732, "utc": "20261222T223907Z", "done": 2560, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 0.877, "utc": "20261222T223908Z", "done": 3072, "temperature": 38, "errors": 0}
+{"n": 3456, "elapsed": 1.022, "utc": "20261222T223908Z", "done": 3584, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.167, "utc": "20261222T223908Z", "done": 4096, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.314, "utc": "20261222T223908Z", "done": 4608, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.459, "utc": "20261222T223908Z", "done": 5120, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.606, "utc": "20261222T223908Z", "done": 5632, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.751, "utc": "20261222T223909Z", "done": 6144, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 1.899, "utc": "20261222T223909Z", "done": 6656, "temperature": 38, "errors": 0}
+{"n": 3456, "elapsed": 2.044, "utc": "20261222T223909Z", "done": 7168, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 2.191, "utc": "20261222T223909Z", "done": 7680, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 2.345, "utc": "20261222T223909Z", "done": 8192, "temperature": 39, "errors": 0}
+{"n": 3456, "elapsed": 2.826, "utc": "20261222T223910Z", "complete": true}

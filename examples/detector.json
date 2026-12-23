@@ -1,0 +1,10 @@
+{
+  "states": ["low", "intermediate", "high"],
+  "null": "background",
+  "plans": [
+    {"name": "single", "n": 1, "alt": "signal", "alpha": 0.04, "epsilon": 0.05},
+    {"name": "pair", "n": 2, "alt": "signal", "alpha": 0.04, "epsilon": 0.05}
+  ],
+  "device": {"labels": 2, "mode": "fixed", "readout": "randomized"},
+  "sampling": "empirical"
+}

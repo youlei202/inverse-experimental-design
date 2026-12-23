@@ -1,0 +1,14 @@
+{
+  "finish": "2026-12-22T19:09:28.390682+00:00",
+  "hardware": {
+    "cupy": "14.3.0",
+    "device": 2,
+    "driver": 13020,
+    "model": "NVIDIA GeForce RTX 5090",
+    "rng": "cuRAND Philox4x32-10",
+    "runtime": 12090
+  },
+  "seconds": 3.9228997230529785,
+  "sha": "3f5efe4812eac184575c981fa4eeea8baef9825cfdf9b9e60d3d719dc64c727e",
+  "start": "2026-12-22T19:09:24.467794+00:00"
+}

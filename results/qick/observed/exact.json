@@ -1,0 +1,202 @@
+{
+  "G": {
+    "oracle": 0.35783845889921373,
+    "rules": {
+      "finite8": {
+        "false_alarm": 0.19046000000000002,
+        "power": 0.34318000000000004,
+        "finite_gap": 0.014658458899213689,
+        "feasible": true
+      },
+      "median_bit": {
+        "false_alarm": 0.19085184000000002,
+        "power": 0.29190144,
+        "finite_gap": 0.06593701889921372,
+        "feasible": false
+      },
+      "fixed_g": {
+        "false_alarm": 0.19046000000000002,
+        "power": 0.34318000000000004,
+        "finite_gap": 0.014658458899213689,
+        "feasible": true
+      },
+      "fixed_e": {
+        "false_alarm": 0.19046495049504952,
+        "power": 0.22851801980198022,
+        "finite_gap": 0.1293204390972335,
+        "feasible": false
+      },
+      "dedicated": {
+        "false_alarm": 0.19046000000000002,
+        "power": 0.34318000000000004,
+        "finite_gap": 0.014658458899213689,
+        "feasible": true
+      },
+      "shared3": {
+        "false_alarm": 0.19046000000000002,
+        "power": 0.34318000000000004,
+        "finite_gap": 0.014658458899213689,
+        "feasible": true
+      },
+      "shared4": {
+        "false_alarm": 0.19046000000000002,
+        "power": 0.34318000000000004,
+        "finite_gap": 0.014658458899213689,
+        "feasible": true
+      },
+      "prefix_mid": {
+        "false_alarm": 0.19076267006126182,
+        "power": 0.2913606492163259,
+        "finite_gap": 0.06647780968288786,
+        "feasible": false
+      },
+      "prefix_score": {
+        "false_alarm": 0.19044,
+        "power": 0.34314,
+        "finite_gap": 0.014698458899213729,
+        "feasible": true
+      },
+      "all_columns": {
+        "false_alarm": 0.19426,
+        "power": 0.3731,
+        "finite_gap": -0.015261541100786258,
+        "feasible": true
+      }
+    }
+  },
+  "E": {
+    "oracle": 0.3609336603167652,
+    "rules": {
+      "finite8": {
+        "false_alarm": 0.19846,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.002333660316765185,
+        "feasible": true
+      },
+      "median_bit": {
+        "false_alarm": 0.19314816000000007,
+        "power": 0.2941977600000001,
+        "finite_gap": 0.06673590031676513,
+        "feasible": false
+      },
+      "fixed_g": {
+        "false_alarm": 0.19236594059405943,
+        "power": 0.22865584158415841,
+        "finite_gap": 0.1322778187326068,
+        "feasible": false
+      },
+      "fixed_e": {
+        "false_alarm": 0.19846,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.002333660316765185,
+        "feasible": true
+      },
+      "dedicated": {
+        "false_alarm": 0.19846,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.002333660316765185,
+        "feasible": true
+      },
+      "shared3": {
+        "false_alarm": 0.19846,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.002333660316765185,
+        "feasible": true
+      },
+      "shared4": {
+        "false_alarm": 0.19846,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.002333660316765185,
+        "feasible": true
+      },
+      "prefix_mid": {
+        "false_alarm": 0.1932510658836779,
+        "power": 0.294965811278256,
+        "finite_gap": 0.06596784903850922,
+        "feasible": false
+      },
+      "prefix_score": {
+        "false_alarm": 0.19846,
+        "power": 0.3586,
+        "finite_gap": 0.0023336603167652403,
+        "feasible": true
+      },
+      "all_columns": {
+        "false_alarm": 0.19727,
+        "power": 0.38504,
+        "finite_gap": -0.02410633968323478,
+        "feasible": true
+      }
+    }
+  },
+  "E2": {
+    "oracle": 0.5019070033260971,
+    "rules": {
+      "finite8": {
+        "false_alarm": 0.19646622276393863,
+        "power": 0.49551634398260874,
+        "finite_gap": 0.006390659343488314,
+        "feasible": true
+      },
+      "median_bit": {
+        "false_alarm": 0.19430318599680008,
+        "power": 0.4507933436928002,
+        "finite_gap": 0.05111365963329684,
+        "feasible": false
+      },
+      "fixed_g": {
+        "false_alarm": 0.1927325786491521,
+        "power": 0.27230986401333207,
+        "finite_gap": 0.229597139312765,
+        "feasible": false
+      },
+      "fixed_e": {
+        "false_alarm": 0.19846000000000003,
+        "power": 0.35860000000000003,
+        "finite_gap": 0.14330700332609703,
+        "feasible": false
+      },
+      "dedicated": {
+        "false_alarm": 0.19430318599680008,
+        "power": 0.4507933436928002,
+        "finite_gap": 0.05111365963329684,
+        "feasible": false
+      },
+      "shared3": {
+        "false_alarm": 0.1984612887012987,
+        "power": 0.41253837657142856,
+        "finite_gap": 0.0893686267546685,
+        "feasible": false
+      },
+      "shared4": {
+        "false_alarm": 0.19629846139153317,
+        "power": 0.4854235124099174,
+        "finite_gap": 0.016483490916179677,
+        "feasible": true
+      },
+      "prefix_mid": {
+        "false_alarm": 0.19451028367280013,
+        "power": 0.4531501553283319,
+        "finite_gap": 0.04875684799776514,
+        "feasible": false
+      },
+      "prefix_score": {
+        "false_alarm": 0.19756996140000005,
+        "power": 0.47976778200000003,
+        "finite_gap": 0.022139221326097025,
+        "feasible": true
+      },
+      "all_columns": {
+        "false_alarm": 0.19493476529999998,
+        "power": 0.746337868,
+        "finite_gap": -0.24443086467390296,
+        "feasible": true
+      }
+    }
+  },
+  "one_bit": {
+    "tv": 0.5263,
+    "weaker_power_upper": 0.30526000000000003,
+    "guaranteed_worst_gap": 0.0525784588992137
+  }
+}

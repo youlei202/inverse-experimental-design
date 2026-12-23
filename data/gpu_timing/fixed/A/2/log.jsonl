@@ -1,0 +1,18 @@
+{"n": 2, "elapsed": 0.0, "utc": "20261222T224920Z", "started": true}
+{"n": 2, "elapsed": 0.45, "utc": "20261222T224921Z", "done": 512, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 0.534, "utc": "20261222T224921Z", "done": 1024, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 0.629, "utc": "20261222T224921Z", "done": 1536, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 0.727, "utc": "20261222T224921Z", "done": 2048, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 0.821, "utc": "20261222T224921Z", "done": 2560, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 0.917, "utc": "20261222T224921Z", "done": 3072, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.014, "utc": "20261222T224921Z", "done": 3584, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.11, "utc": "20261222T224921Z", "done": 4096, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.207, "utc": "20261222T224922Z", "done": 4608, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.304, "utc": "20261222T224922Z", "done": 5120, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.401, "utc": "20261222T224922Z", "done": 5632, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.498, "utc": "20261222T224922Z", "done": 6144, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.596, "utc": "20261222T224922Z", "done": 6656, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.696, "utc": "20261222T224922Z", "done": 7168, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.793, "utc": "20261222T224922Z", "done": 7680, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 1.891, "utc": "20261222T224922Z", "done": 8192, "temperature": 37, "errors": 0}
+{"n": 2, "elapsed": 2.56, "utc": "20261222T224923Z", "complete": true}
